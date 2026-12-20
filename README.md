@@ -1,3 +1,20 @@
+# OneRep
+
+OneRep is a strength training tracker for Apple Watch and iPhone. The watch uses wrist motion to detect sets and count reps on-device for supported exercises. You can review the count, correct it if needed, and log your weight before saving the set.
+
+## What you can do
+
+- **Train from your wrist.** Start a workout, switch exercises, and use a rest timer between sets.
+- **Plan and review on iPhone.** Set up routines with target sets and reps, follow a live Watch workout, and review completed sessions.
+- **Log workouts offline.** The watch saves confirmed sets locally and syncs completed workouts when your iPhone reconnects.
+
+The app uses SwiftUI and SwiftData, with Core Motion for wrist-motion detection, HealthKit for workout sessions, and WatchConnectivity for device sync. See the [OneRep development notes](docs/ONE_REP_MVP.md) and [local setup guide](docs/LOCAL_DEVELOPMENT.md) to explore the implementation or run it yourself.
+
+OneRep builds on the MIT-licensed HellBentIron strength tracker.
+
+<details>
+<summary>Upstream HellBentIron documentation</summary>
+
 # OneRep development fork
 
 This fork builds OneRep, an iPhone and Apple Watch strength logger, from the MIT-licensed `strength_tracker` project. See the [OneRep MVP](docs/ONE_REP_MVP.md) and [local development setup](docs/LOCAL_DEVELOPMENT.md) for the current scope and build instructions. The upstream documentation below describes features of the base app; some are hidden or changed for OneRep V1.
@@ -489,3 +506,6 @@ xcodebuild test -project StrengthTracker.xcodeproj \
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+</details>
